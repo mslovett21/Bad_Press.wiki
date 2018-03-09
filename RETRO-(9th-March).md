@@ -13,3 +13,11 @@ Set up django project with basic configurations. Made landing page with search b
 Mobile display not stylized. Although django project could be pushed to personal repo, failed to push into group repo. 
 ### Improvements
 Need to figure out what went wrong with pushing project. Uploaded in zip file as placeholder. Need to learn d3 to put in interactive map. Also fix mobile view.
+
+## Patrycja
+### What worked well?
+Successfully scraped CNN for articles about West Virginia candidates.
+### What did not work well?
+Part of Speech Tagging in NLTK - the library I found works for Python 2.7
+### What actions can I take to improve our process going forward?
+Find POS tagging for Python 3.
