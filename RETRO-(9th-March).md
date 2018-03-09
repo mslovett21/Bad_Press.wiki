@@ -17,8 +17,12 @@ Need to figure out what went wrong with pushing project. Uploaded in zip file as
 ## Patrycja
 ### What worked well?
 Successfully scraped CNN for articles about West Virginia candidates.
+Put articles from FoxNews, CNN and NYT in vector format. (no tagging)
+
 ### What did not work well?
+Scrapped only first page of the results for each candidate on NYT website. (Show more button gives me troubles)
 Part of Speech Tagging in NLTK - the library I found works for Python 2.7
+
 ### What actions can I take to improve our process going forward?
 Find POS tagging for Python 3.
 
