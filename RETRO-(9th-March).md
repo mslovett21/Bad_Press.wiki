@@ -6,10 +6,10 @@ Some scraped articles have advertisements that got scraped along with the articl
 ### What actions can I take to improve our process going forward?
 Fix python script so that candidate's name appears properly in json file.
 
-# Ricky
-# Worked well
+## Ricky
+###  Worked well
 Set up django project with basic configurations. Made landing page with search bar, stylized with the help of templates. Using mdbootstrap as framework.
-# Not so well
+###  Not so well
 Mobile display not stylized. Although django project could be pushed to personal repo, failed to push into group repo. 
-# Improvements
+### Improvements
 Need to figure out what went wrong with pushing project. Uploaded in zip file as placeholder. Need to learn d3 to put in interactive map. Also fix mobile view.
