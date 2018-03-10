@@ -28,8 +28,10 @@ Find POS tagging for Python 3.
 
 ## Sarah
 ### What worked well?
-?
+Nothing felt like it went well.
+
 ### What did not work well?
-?
+Tutorials for setting up a Django page were convoluted and unclear. It wasn't easy. Also, embedding j3 graphs into a page.
+
 ### What actions can I take to improve our process going forward?
-?
+? Don't leap into making parts of [personally] unused technologies, figure out how it works first.
