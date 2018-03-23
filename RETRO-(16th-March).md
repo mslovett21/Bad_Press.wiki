@@ -1,10 +1,10 @@
 ## Renat
 ### What worked well?
-
+Downloaded and ran mysql and Django tutorials
 ### What did not work well?
-
+hard to work with mysql in commandline 
 ### What actions can I take to improve our process going forward?
-
+connect mysql server with Django 
 
 ## Ricky
 ###  Worked well
