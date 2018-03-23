@@ -16,13 +16,14 @@ Keep on learning Django/D3. Goal for next week is to research Django templates, 
 
 ## Patrycja
 ### What worked well?
-
+Designed SQL tables for our database.
+I created a Jupyter Notebook with code to populate mySql databse with our data.
 
 ### What did not work well?
-
+Everything was fine.
 
 ### What actions can I take to improve our process going forward?
-
+Do more.
 
 ## Sarah
 ### What worked well?
