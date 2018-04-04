@@ -8,11 +8,11 @@ work on the front end, pages of the website in Django
 
 ## Ricky
 ###  Worked well
-
+Added links to wiki page when you click on state. 
 ###  Not so well
-
+Need to learn how django links webpages together.
 ### Improvements
-
+Laptop in shop, will be repaired soon. Will study django.
 
 ## Patrycja
 ### What worked well?
