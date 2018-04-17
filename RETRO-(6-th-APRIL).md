@@ -1,10 +1,12 @@
 ## Renat
 ### What worked well?
+Nothing worked well.
 
 ### What did not work well?
+Hard to follow tutorials on how to pull mysql database contents.
 
 ### What actions can I take to improve our process going forward?
-
+To simplify things, change database from mysql to sqlite, since it is easier to work with in Django.
 
 ## Ricky
 ###  Worked well
