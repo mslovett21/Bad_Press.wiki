@@ -38,3 +38,12 @@ Learn more about databases usage in Django.
 
 ### What actions can I take to improve our process going forward?
 - Nothing
+
+
+
+Overall:
+
+SCOPE OF THE PROJECT (UPDATED):
+We will use 3 sources of articles: NYT, CNN and FoxNews
+We will gather all informations for the following 3 states: Virginia, West Virginia, Texas
+We will provide less querying options: search by state or by name only
