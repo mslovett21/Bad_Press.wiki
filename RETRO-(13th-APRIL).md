@@ -31,9 +31,10 @@
 
 ## Sarah
 ### What worked well?
-
+- Was able to vectorize articles about West Virginia candidates into td-idf form.
 
 ### What did not work well?
-
+- Nothing
 
 ### What actions can I take to improve our process going forward?
+- Nothing
