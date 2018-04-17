@@ -21,13 +21,13 @@
 
 ## Patrycja
 ### What worked well?
-
+I set up templates for a state results and articles results in Django.
 
 ### What did not work well?
-
+Setting up models and dynamic URLs.
 
 ### What actions can I take to improve our process going forward?
-
+Learn more about databases usage in Django. 
 
 ## Sarah
 ### What worked well?
