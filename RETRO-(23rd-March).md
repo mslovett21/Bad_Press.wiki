@@ -28,9 +28,11 @@ We keep doing the parts that were assigned to us for a given week.
 
 ## Sarah
 ### What worked well?
-
+- started summarization on data
 
 ### What did not work well?
-
+- didn't discuss what kind of summarization to eventually choose. We compared some kinds earlier in the course but never made a final decision until now.
+- working with the database that Patrycja designed without asking her questions I had about it
 
 ### What actions can I take to improve our process going forward?
+- ask questions as soon as possible to clear up any possible issues
