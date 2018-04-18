@@ -10,11 +10,11 @@ To simplify things, change database from mysql to sqlite, since it is easier to 
 
 ## Ricky
 ###  Worked well
- 
+ D3 pieces assigned (Horizontal bar graph, Popularity chart, Word cloud) all completed. Changed style/colors of map. 
 ###  Not so well
-
+ Animations on load would make website stand out better. 
 ### Improvements
-
+ Test out how parallax backgrounds look on pages. Better user feedback (Bars lighten on mouse hover, tool tips) 
 
 ## Patrycja
 ### What worked well?
