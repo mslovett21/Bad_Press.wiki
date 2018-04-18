@@ -11,13 +11,11 @@ Continue going through tutorials, checkout more tutorials on making urls.
 
 ## Ricky
 ###  Worked well
-
-
+   Added feedback improvements, changed d3 bar graph to plain old progress bars. Was able to add on load animations to these data pieces. Formatted layout of pages.
 ###  Not so well
-
-
+   Wanted to add news feed segment to profile page. Wanted to add text formatting js function to make article summary less of a wall of text(Currently formatted by hand). 
 ### Improvements
-
+   Need to get up to speed on Django to help with connections. Can style website more, add functions like legend to US map and general tool tip. Thinking on a way to put mission statement on main page without obscuring map.
 
 ## Patrycja
 ### What worked well?
