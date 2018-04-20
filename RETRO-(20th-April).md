@@ -10,10 +10,11 @@ Need to link the states in state graph on the home page to state results page, a
 
 ## Ricky
 ###  Worked well
-
+Added about page, with blurred background. Added radial progress bar to article page. Added tool tip to US map. Added short Mission statement tagline as carousel item. Started looking into UX design and color theory--added test page to play with fonts and styles.
 ###  Not so well
-
+js file paths for barAnimate.js, radialprogress.js and d3.word.cloud.js are not loading correctly. Other js files load as intented. Made bandaid solution for now by putting js scripts directly inside html. Possible solution is putting paths in header, as the js files that loaded correctly were in header.
 ### Improvements
+There can be a lot of room for improvement on website aesthetic. Will try to make pages more cohesive and engaging.
 
 ## Patrycja
 ### What worked well?
