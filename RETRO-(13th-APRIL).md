@@ -3,7 +3,7 @@
 Connected database contents to candidate list page of Texas candidates. Getting the hang of Django.
 
 ### What did not work well?
-Making dynamic urls for each candidate is a problem because it is hard to debug mistakes and see what is causing problems. 
+Making dynamic urls for each candidate is a problem because it is hard to debug mistakes and see what is causing problems, using UUID for candidate ids is a mistake.
 
 ### What actions can I take to improve our process going forward?
 Continue going through tutorials, checkout more tutorials on making urls. 
