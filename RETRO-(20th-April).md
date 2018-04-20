@@ -1,9 +1,12 @@
 ## Renat
 ### What worked well?
+Successfully created dynamic urls for candidates, issues, and articles. Able to run through the website by clicking those links.
 
 ### What did not work well?
+Needed to add candidate full name to models to query candidates in article page. 
 
 ### What actions can I take to improve our process going forward?
+Need to link the states in state graph on the home page to state results page, and need to create and link Issues on candidate page.
 
 ## Ricky
 ###  Worked well
