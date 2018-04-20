@@ -17,10 +17,14 @@ Need to link the states in state graph on the home page to state results page, a
 
 ## Patrycja
 ### What worked well?
+Group work- everyone is contributing and making progress towards the completion of the task.
 
 ### What did not work well?
+The graphs done with d3 java script are not always loading correctly:
+- is it because of OS and browsers?
 
 ### What actions can I take to improve our process going forward?
+Research more about d3 JS.
 
 ## Sarah
 ### What worked well?
