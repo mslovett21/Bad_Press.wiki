@@ -10,10 +10,11 @@ Add functionality to search bar. Keep adding links to articles in Issue field. A
 
 ## Ricky
 ###  Worked well
-
+Added news-feed item to candidate profile. Added transition effects (slide in, fade on/away) to about page and issue page. Changed banner to gradient colors (purple to fuchsia for now). Added styles for future use.
 ###  Not so well
-
+Transition effect on issue page (fade away side message of articles found) is slow, due to for loop. Some images are slow to load. Thinking of adding a short pre-loader to certain pages. Forgot to add white font color style to nav bar, will push later.
 ### Improvements
+I should experiment more with styles. Style changes so far are conservative. 
 
 ## Patrycja
 ### What worked well?
