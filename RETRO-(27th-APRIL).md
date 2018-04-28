@@ -25,7 +25,10 @@ I should experiment more with styles. Style changes so far are conservative.
 
 ## Sarah
 ### What worked well?
+Was able to separate code so far into different scripts. I've removed many useless words from the corpus to analyze the tagging. 
 
 ### What did not work well?
+Tagging results are still not great.
 
 ### What actions can I take to improve our process going forward?
+Ask people I know who are better at nlp/topic analysis/sentiment analysis about other approaches. Already started.
