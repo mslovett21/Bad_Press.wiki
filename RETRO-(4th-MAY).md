@@ -9,11 +9,12 @@
 
 ## Ricky
 ###  Worked well
-
+Added fading note on candidate/issue article search. Added img folder to static, with test backgrounds. Fixed news-feed style. Styled candidate page (really just added grey header to data pieces) Fixed word cloud not taking variables with Patrycia.
 ###  Not so well
-
+Added backgrounds, issues with taking away user focus. Will send some background images for us to play with.
 ### Improvements
-
+Need to fix radial progress bar, does not with variables. Just fixed uneven containers in profile page; will push later.
+Convert px styles to use vh and vw to standardize views across machines with different resolutions.
 
 ## Patrycja
 ### What worked well?
