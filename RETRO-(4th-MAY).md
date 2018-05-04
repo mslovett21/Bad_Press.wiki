@@ -1,11 +1,12 @@
 ## Renat
 ### What worked well?
-
+Input data into sqlite. Added some articles for candidates who didn't have articles. 
 
 ### What did not work well?
-
+Input data into sqlite did not go well with some fields. Didn't have time to implement search bar.
 
 ### What actions can I take to improve our process going forward?
+Implement the search bar functionality.
 
 ## Ricky
 ###  Worked well
