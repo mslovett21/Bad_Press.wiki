@@ -1,6 +1,6 @@
 # Bones (Minimum User Expectation)
 As a user, it is important that the product works as specified. A user knows our website is working when the following data pieces shows up on their view:
-
+<br>
 Navigation:
     --Search Bar (allowing input) 
     --US MAP (that links to all candidates for selected state) 
