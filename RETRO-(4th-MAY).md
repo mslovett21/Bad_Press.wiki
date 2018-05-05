@@ -19,10 +19,11 @@ Convert px styles to use vh and vw to standardize views across machines with dif
 
 ## Patrycja
 ### What worked well?
-
+Renat and I were able to add data to database using ORMs.
 ### What did not work well?
-
+Some models had to be changed. I couldn't satisfy one to one relationship while loading data and had to redesign our models. We used Sqlite because it is default for Django and there are plenty of tutorials. However, while importing data I got the database locked up due to too much data. Sqlite will not scale for our website. 
 ### What actions can I take to improve our process going forward?
+Be more productive during class time. Ask for feedback from our teachers in residence. 
 
 ## Sarah
 ### What worked well?
