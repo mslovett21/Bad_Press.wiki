@@ -18,10 +18,13 @@ I should experiment more with styles. Style changes so far are conservative.
 
 ## Patrycja
 ### What worked well?
-
+We learn how to create dynamic URLs.
 ### What did not work well?
-
+I could not get two straing variables in a dynamic URL so I needed to settle on digit plus string variable.
+WANTED: badpress/Environment/Cruz
+SETTLE WITH: badpress/1/Cruz
 ### What actions can I take to improve our process going forward?
+Be more inspirational. 
 
 ## Sarah
 ### What worked well?
